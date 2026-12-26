@@ -49,7 +49,13 @@ object tracking/
 The Adaptive Memory recovery score matches the tested Colab implementation (`Cell 41 / In[43]`) exactly:
 
 $$
-S_{\text{recovery}} = \operatorname{clip}\!\left(0.5 \cdot S_{\text{motion}} + 0.4 \cdot S_{\text{appearance}} + 0.1 \cdot S_{\text{time}},\; 0,\; 1\right)
+S_{\text{recovery}} =
+\operatorname{clip}\left(
+0.5S_{\text{motion}}
++ 0.4S_{\text{appearance}}
++ 0.1S_{\text{time}},
+\,0,\,1
+\right)
 $$
 
 ### Hard Gates (score returns `0.0` if violated)
