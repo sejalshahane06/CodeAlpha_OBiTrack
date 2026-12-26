@@ -48,8 +48,9 @@ object tracking/
 
 The Adaptive Memory recovery score matches the tested Colab implementation (`Cell 41 / In[43]`) exactly:
 
+
 $$
-S_{\text{recovery}} = \operatorname{clip}\left(0.5\,S_{\text{motion}} + 0.4\,S_{\text{appearance}} + 0.1\,S_{\text{time}},\;0,\;1\right)
+S_{\text{recovery}} = \mathrm{clip}\left(0.5 \cdot S_{\text{motion}} + 0.4 \cdot S_{\text{appearance}} + 0.1 \cdot S_{\text{time}},\,0,\,1\right)
 $$
 
 ### Hard Gates (score returns `0.0` if violated)
@@ -126,6 +127,8 @@ No ground-truth annotations are bundled with this project or uploaded videos. Th
 | Internal / Independent / Multi-alias collisions | N/A | 0 / 0 / 0 |
 | Avg recovery score (min – max) | N/A | 0.8298 (0.7318 – 0.9326) |
 | Processing time / FPS (Tesla T4) | 11.16 s / 21.51 FPS | 9.82 s / 24.44 FPS |
+
+**Note:** N/A indicates that the metric is not applicable to the standard ByteTrack baseline because it does not implement the proposed adaptive memory, identity recovery, recovery scoring, or custom collision-audit mechanisms. These metrics are evaluated only for the Adaptive Memory pipeline.
 
 ### Honest Evaluation Scope & Limitations
 - **No IDF1, MOTA, or HOTA claims:** Standard MOT accuracy metrics require human-annotated ground-truth bounding boxes and identities. This application intentionally **omits** IDF1, MOTA, and HOTA rather than fabricating or estimating them.
