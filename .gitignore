@@ -1,0 +1,41 @@
+# Original Google Colab notebook (286 MB — exceeds GitHub's 100 MB file limit)
+Untitled4.ipynb
+
+# Pretrained YOLO26n weights (downloaded automatically by Ultralytics on first run)
+yolo26n.pt
+*.pt
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Temporary files & logs
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+adaptive_mot_*/
+
+# Generated output & sample videos
+*.mp4
+*.avi
+*.mov
+*.mkv
+runs/
+outputs/
+
+# Local IDE / editor settings
+.vscode/
+.idea/
+
+# Local secrets (if any are added later)
+.env
